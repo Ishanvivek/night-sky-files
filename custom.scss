@@ -1,0 +1,8 @@
+/*-- scss:defaults --*/
+$body-bg: #05070f;
+$body-color: #e8f1ff;
+$link-color: #00e5ff;
+/*-- scss:rules --*/
+h1,h2,h3 { color: #39ff14; letter-spacing: .02em; }
+.cell-output-display img { max-width: 100%; height: auto; border-radius: 6px; }
+.cell-output-display { overflow-x: auto; }

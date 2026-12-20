@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "The Night Sky Files"
+  navbar: false
+
+format:
+  html:
+    theme: [cyborg, custom.scss]
+    toc: true
+    toc-location: left
+    toc-title: "Chapters"
+    code-fold: true
+    code-summary: "Show code"
+    code-tools: true
+    page-layout: full
+    smooth-scroll: true
+    fig-responsive: true
+    embed-resources: false
+execute:
+  enabled: false
